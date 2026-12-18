@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Certificates</title>
+<style>
+  body{margin:0;background:#e9e9e9;display:flex;flex-direction:column;align-items:center;gap:32px;padding:32px 0}
+  .wrap{width:min(1000px,94vw)}
+  .cert{position:relative;transform-origin:0 0;overflow:hidden;background:#fff}
+  .cert *{box-sizing:border-box}
+  .a{position:absolute;white-space:nowrap}
+  svg{position:absolute;left:0;top:0}
+
+  /* ---------- 1: Helsinki ---------- */
+  #c1{width:2000px;height:1413px;background:#e2c7b8;color:#1d3b43;font-family:"Times New Roman","Liberation Serif",serif}
+  #c1 .panel{position:absolute;left:149px;width:1721px;background:#f6eae8}
+  #c1 .ctr{left:0;width:2000px;text-align:center}
+
+  /* ---------- 2: Cisco ---------- */
+  #c2{width:626px;height:483px;font-family:Arial,Helvetica,sans-serif;color:#222}
+  #c2 .li{font-size:9.6px;line-height:12px;color:#333}
+
+  /* ---------- 3: DeepLearning.AI ---------- */
+  #c3{width:1600px;height:1200px;font-family:"Segoe UI",Roboto,Arial,sans-serif;color:#111}
+</style>
+</head>
+<body>
+
+<!-- ======================= 1 ======================= -->
+<div class="wrap" data-w="2000"><div class="cert" id="c1">
+  <div class="panel" style="top:63px;height:573px"></div>
+  <div class="panel" style="top:669px;height:682px"></div>
+
+  <svg width="2000" height="1413" viewBox="0 0 2000 1413">
+    <!-- green squiggle -->
+    <path d="M95 40 L150 120 C190 190 230 245 270 242 C330 235 365 195 350 152 C338 120 300 108 230 112 C150 115 100 125 70 190 C22 270 28 380 68 458" fill="none" stroke="#a7b5aa" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- dark stripes right -->
+    <path d="M2000 180 L2000 255 L1870 435 L1870 352 Z" fill="#1d3b43"/>
+    <path d="M2000 412 L2000 485 L1850 662 Q1825 670 1815 648 L1870 575 L1870 495 Z" fill="#1d3b43"/>
+    <!-- dark blobs left -->
+    <path d="M0 655 C60 690 130 770 137 805 C135 870 70 925 0 936 Z" fill="#1d3b43"/>
+    <path d="M0 1075 C40 1020 100 1008 149 1005 L149 1290 C90 1292 30 1252 0 1210 Z" fill="#1d3b43"/>
+    <!-- green blob right -->
+    <path d="M1830 765 C1900 752 1960 752 2000 765 L2000 1085 C1960 1102 1900 1105 1850 1092 C1780 1072 1725 1040 1728 995 C1735 930 1790 800 1830 765 Z" fill="#a7b5aa"/>
+    <!-- Signature -->
+    <path d="M370 1055 L815 1055" stroke="#1d3b43" stroke-width="2"/>
+    <path d="M420 1070 C405 1050 412 1020 422 1010 C430 1030 425 1060 435 1040 C445 1025 450 1022 458 1030 C465 1018 480 1030 500 1025 M540 1030 C548 1010 555 1000 548 1025 C540 1040 560 1020 570 1003 C575 1020 585 1035 625 1010 C610 1030 590 1020 580 1025 C640 1020 700 1000 705 1000" fill="none" stroke="#1d3b43" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- University logo (flame + squares) -->
+    <g fill="#d6cbc9">
+      <rect x="1006" y="133" width="16" height="16"/><rect x="1006" y="198" width="16" height="16"/><rect x="1006" y="264" width="16" height="16"/>
+      <path d="M937 180 C960 175 975 170 985 160 C990 175 1010 160 1020 172 C1035 158 1055 175 1070 195 C1085 205 1095 215 1092 222 C1070 215 1060 225 1050 240 C1035 235 1030 255 1020 262 C1010 250 1000 262 985 255 C975 235 950 240 940 245 C955 230 965 222 980 218 C960 210 945 200 937 180 Z"/>
+    </g>
+    <text x="1013" y="310" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="21" fill="#d6cbc9" letter-spacing="-.5">UNIVERSITY OF HELSINKI</text>
+    <!-- partner logos (grey) -->
+    <g fill="#e0d6d4" font-family="Arial,sans-serif" font-weight="700">
+      <text x="332" y="1288" font-size="74" letter-spacing="3">FCAI</text>
+      <text x="532" y="1282" font-size="64" letter-spacing="-4">HiDATA</text>
+      <text x="534" y="1297" font-size="10" letter-spacing="-.2">HELSINKI CENTRE FOR DATA SCIENCE</text>
+      <path d="M786 1230 h28 v14 h-28z M790 1250 h20 v14 h-20z" />
+      <text x="767" y="1291" font-size="9" font-family="Times New Roman,serif" font-weight="400" letter-spacing="2">MINISTRY</text>
+      <text x="762" y="1304" font-size="9" font-family="Times New Roman,serif" font-weight="400" letter-spacing="2">OF FINANCE</text>
+      <path d="M902 1232 h110 a16 16 0 0 1 16 16 v22 a16 16 0 0 1 -16 16 h-30 l-12 10 l-12 -10 h-56 a16 16 0 0 1 -16 -16 v-22 a16 16 0 0 1 16 -16z" fill="none" stroke="#e0d6d4" stroke-width="5"/>
+      <text x="905" y="1272" font-size="26">Helsinki</text>
+      <g stroke="#e0d6d4" stroke-width="5"><path d="M1079 1235l14 14m0-14l-14 14M1079 1255l14 14m0-14l-14 14M1079 1275l14 14m0-14l-14 14"/></g>
+      <text x="1108" y="1260" font-size="34" font-weight="400">City of</text>
+      <text x="1108" y="1292" font-size="34" font-weight="400">Amsterdam</text>
+      <text x="1416" y="1235" font-size="20" letter-spacing="5" font-weight="400" fill="#e0d6d4">SUPPORTED BY</text>
+      <text x="1320" y="1290" font-size="43" letter-spacing="-1">MAYOR OF LONDON</text>
+    </g>
+  </svg>
+
+  <div class="a" style="left:0;width:1970px;text-align:center;top:318px;font-size:132px;font-weight:700;line-height:1.2">Ethics of AI</div>
+  <div class="a" style="left:0;width:1870px;text-align:center;top:477px;font-size:80px;line-height:1.2">Certificate of Completion</div>
+
+  <div class="a" style="left:0;width:2000px;text-align:center;top:742px;font-size:58px;font-weight:700;font-family:Arial,Helvetica,sans-serif;line-height:1.2;padding-left:0">Adnan Masood, PhD.</div>
+  <div class="a" style="left:471px;top:820px;width:1085px;height:2px;background:#1d3b43"></div>
+  <div class="a" style="left:527px;top:854px;font-size:36px">has successfully completed the 2 ECTS online course</div>
+
+  <div class="a" style="left:369px;top:1075px;font-size:30px;color:#5b5b5b">Jukka K. Nurminen</div>
+  <div class="a" style="left:367px;top:1120px;font-size:30px;color:#5b5b5b">Professor, University of Helsinki</div>
+  <div class="a" style="left:1146px;top:1000px;font-size:24px;color:#555;font-family:Arial,sans-serif">September 4, 2025</div>
+  <div class="a" style="left:1149px;top:1078px;font-size:24px;color:#555;font-family:Arial,sans-serif">https://certificates.mooc.fi/validate/mjctgo1ev7d</div>
+</div></div>
+
+<!-- ======================= 2 ======================= -->
+<div class="wrap" data-w="626"><div class="cert" id="c2">
+  <div class="a" style="left:0;top:0;width:626px;height:9px;background:#000"></div>
+  <div class="a" style="left:27px;top:31px;width:572px;height:434px;border:1.5px solid #1b2f5c"></div>
+  <div class="a" style="left:30px;top:34px;width:566px;height:428px;border:.6px solid #1b2f5c"></div>
+
+  <svg width="626" height="483" viewBox="0 0 626 483">
+    <defs><clipPath id="fr"><rect x="31" y="35" width="565" height="427"/></clipPath></defs>
+    <g clip-path="url(#fr)">
+      <circle cx="590" cy="207" r="103" fill="#6cb942"/>
+      <g stroke-linecap="butt" fill="none">
+        <path d="M468 168 L626 8" stroke="#1db3ea" stroke-width="12" transform="translate(-14 -6)"/>
+        <path d="M480 175 L626 28" stroke="#0e2a5c" stroke-width="13" transform="translate(-6 0)"/>
+        <path d="M497 185 L626 56" stroke="#0c9a55" stroke-width="12"/>
+        <path d="M570 252 L626 208" stroke="#f5a623" stroke-width="12"/>
+        <path d="M562 238 L626 186" stroke="#7cc4a0" stroke-width="7"/>
+      </g>
+    </g>
+    <!-- Cisco logo -->
+    <g fill="#222">
+      <rect x="51" y="62" width="2.2" height="9"/><rect x="56" y="57" width="2.2" height="14"/><rect x="61" y="52" width="2.2" height="19"/><rect x="66" y="57" width="2.2" height="14"/><rect x="71" y="62" width="2.2" height="9"/><rect x="76" y="57" width="2.2" height="14"/><rect x="81" y="52" width="2.2" height="19"/><rect x="86" y="57" width="2.2" height="14"/><rect x="91" y="62" width="2.2" height="9"/>
+    </g>
+    <text x="55" y="82" font-weight="700" font-size="9" letter-spacing="1.2" fill="#222">CISCO</text>
+    <text x="99" y="68" font-size="14.5" fill="#222">Networking</text>
+    <text x="99" y="82" font-size="14.5" fill="#222">Academy</text>
+    <!-- badge -->
+    <g>
+      <rect x="64" y="368" width="52" height="60" rx="4" fill="#7cc04b"/>
+      <path d="M64 400 Q90 385 116 395 L116 424 Q90 432 64 424Z" fill="#a6d77b"/>
+      <rect x="64" y="368" width="52" height="14" rx="3" fill="#e9f4e0"/>
+      <text x="90" y="379" font-size="5" text-anchor="middle" fill="#2a5">Networking Academy</text>
+      <text x="90" y="395" font-size="5.5" text-anchor="middle" font-weight="700" fill="#fff">Verified</text>
+    </g>
+    <g id="qr" transform="translate(137 370)"></g>
+    <text x="165" y="432" font-size="6" text-anchor="middle" fill="#333">Scan to Verify</text>
+    <!-- signature -->
+    <path d="M345 384 C350 370 362 372 360 384 C370 372 380 372 378 386 M378 386 C395 370 405 372 410 380 C425 378 435 370 450 376 C460 380 470 376 480 386 M345 388 C400 392 440 386 484 384" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M327 401 H523" stroke="#555" stroke-width=".8"/>
+  </svg>
+
+  <div class="a" style="left:53px;top:100px;font-size:21.5px;font-weight:700;color:#0f2a56;letter-spacing:-.2px;font-family:'Segoe UI',Arial,sans-serif">Certificate of Course Completion</div>
+  <div class="a" style="left:56px;top:151px;font-size:19px;color:#1a8fc4;font-family:'Segoe UI','Open Sans',Arial,sans-serif">Sunday Obinna Stanley</div>
+  <div class="a li" style="left:53px;top:198px;font-size:11.2px;line-height:14px;color:#444">has successfully achieved student level credential for completing<br>the <span style="color:#111">Introduction to Cybersecurity</span> course.</div>
+  <div class="a" style="left:53px;top:243px;font-size:11.2px;color:#444">The student was able to proficiently:</div>
+  <div class="a li" style="left:62px;top:268px;line-height:12.4px">
+    <div>•</div><div>•</div><div>•</div><div>•</div><div>•</div></div>
+  <div class="a li" style="left:79px;top:268px;line-height:12.4px;font-size:9.4px;color:#333">
+    <div>Explain the basics of being safe online, including what cybersecurity is and its potential impact.</div>
+    <div>Explain the most common cyber threats, attacks, and vulnerabilities.</div>
+    <div>Explain how to protect oneself while online.</div>
+    <div>Explain how organizations can protect their operations against these attacks.</div>
+    <div>Access a variety of information and resources to explore the different career options in cybersecurity.</div></div>
+  <div class="a" style="left:331px;top:405px;font-size:8.2px;line-height:10.5px;color:#333">Laura Quintana<br>Vice President and General Manager<br>Cisco Networking Academy</div>
+  <div class="a" style="left:57px;top:438px;font-size:7.5px;color:#222">July 20, 2024</div>
+</div></div>
+
+<!-- ======================= 3 ======================= -->
+<div class="wrap" data-w="1600"><div class="cert" id="c3">
+  <svg width="1600" height="1200" viewBox="0 0 1600 1200">
+    <defs>
+      <linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#f68a90"/><stop offset=".25" stop-color="#f9a2a8"/><stop offset=".3" stop-color="#f68a90"/><stop offset=".72" stop-color="#f68a90"/><stop offset=".78" stop-color="#f9a2a8"/><stop offset="1" stop-color="#f58088"/></linearGradient>
+      <path id="circ" d="M1385 300 m-80 0 a80 80 0 1 1 160 0 a80 80 0 1 1 -160 0"/>
+    </defs>
+    <!-- logo -->
+    <circle cx="106" cy="68" r="27" fill="#f4606b"/>
+    <circle cx="106" cy="68" r="17" fill="none" stroke="#fff" stroke-width="5"/>
+    <circle cx="106" cy="68" r="8" fill="#fff"/>
+    <text x="140" y="87" font-size="52" fill="#f4606b" font-family="Segoe UI,Arial,sans-serif" font-weight="500" letter-spacing="-1">DeepLearning.AI</text>
+    <!-- ribbon -->
+    <path d="M1268 0 H1504 V1062 L1386 997 L1268 1062 Z" fill="url(#rb)"/>
+    <!-- seal -->
+    <path id="scal" fill="#f77f86"/>
+    <circle cx="1385" cy="300" r="132" fill="#fff"/>
+    <circle cx="1385" cy="300" r="132" fill="none" stroke="#fbd0d3" stroke-width="3"/>
+    <circle cx="1385" cy="300" r="70" fill="none"/>
+    <text font-size="17" fill="#555" font-family="Segoe UI,Arial,sans-serif" letter-spacing="1"><textPath href="#circ" startOffset="0">· CERTIFIED DeepLearning.AI · CERTIFIED DeepLearning.AI ·</textPath></text>
+    <circle cx="1385" cy="298" r="57" fill="#f4606b"/>
+    <circle cx="1385" cy="298" r="38" fill="none" stroke="#fff" stroke-width="9"/>
+    <circle cx="1385" cy="290" r="19" fill="#fff"/>
+    <!-- button -->
+    <rect x="1216" y="536" width="352" height="64" rx="8" fill="#f75d68"/>
+    <text x="1392" y="580" text-anchor="middle" font-size="31" fill="#fff" font-family="Segoe UI,Arial,sans-serif">3 Courses</text>
+    <!-- signatures -->
+    <path d="M115 945 C130 930 150 925 160 930 C165 900 168 880 178 890 C175 915 170 940 175 935 C185 930 190 935 195 940 M238 905 C245 890 250 880 255 878 C262 895 262 925 258 945 C258 960 270 985 285 985 C290 960 300 935 322 915 M238 925 C260 915 280 920 290 912" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M625 945 C650 960 680 950 690 920 C685 905 670 900 665 915 C675 935 710 940 730 930 C760 920 790 930 805 925 M822 925 C830 900 850 890 865 892 C880 900 870 930 855 940 C860 935 880 905 895 905 C920 905 940 930 960 925 C975 920 982 915 985 930 C980 950 940 950 900 940" fill="none" stroke="#2a2a5c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="995" width="480" height="5" fill="#141a2e"/>
+    <rect x="624" y="995" width="480" height="5" fill="#141a2e"/>
+  </svg>
+
+  <div class="a" style="left:80px;top:166px;font-size:41px;color:#5b6b85;font-weight:500;line-height:1.2">Professional Certificate</div>
+  <div class="a" style="left:80px;top:258px;font-size:61px;font-weight:500;line-height:1.2;color:#161616">Ridwan Faturrahman</div>
+  <div class="a" style="left:80px;top:346px;font-size:27px;color:#5b6b85;line-height:1.2">has successfully completed</div>
+  <div class="a" style="left:80px;top:428px;font-size:39px;font-weight:500;line-height:1.2;color:#161616">PyTorch for Deep Learning</div>
+  <div class="a" style="left:80px;top:497px;font-size:27px;line-height:1.2">completing courses in:</div>
+  <div class="a" style="left:80px;top:577px;font-size:27px;line-height:40px">
+    <div><span style="display:inline-block;width:40px;font-size:30px">●</span>PyTorch: Fundamentals</div>
+    <div><span style="display:inline-block;width:40px;font-size:30px">●</span>PyTorch: Techniques and Ecosystem Tools</div>
+    <div><span style="display:inline-block;width:40px;font-size:30px">●</span>PyTorch: Advanced Architectures and Deployment</div>
+  </div>
+  <div class="a" style="left:80px;top:1010px;font-size:24.5px;line-height:32px">Andrew Ng<br>Founder of DeepLearning.AI</div>
+  <div class="a" style="left:624px;top:1010px;font-size:24.5px;line-height:32px">Laurence Moroney<br>Course Instructor, DeepLearning.AI</div>
+  <div class="a" style="left:80px;top:1113px;font-size:24.5px;line-height:32px;color:#6b7a90">Issued on January 29, 2026 · ID: 142c48fe-0aae-4a75-89e4-037cf2a3f6c7;<br>Verified at: <span style="color:#0b8fb5">https://www.deeplearning.ai/certificates/142c48fe-0aae-4a75-89e4-037cf2a3f6c7</span></div>
+</div></div>
+
+<script>
+// scale each cert to its wrapper width
+function fit(){
+  document.querySelectorAll('.wrap').forEach(w=>{
+    const c=w.firstElementChild, k=w.clientWidth/+w.dataset.w;
+    c.style.transform=`scale(${k})`; w.style.height=c.offsetHeight*k+'px';
+  });
+}
+addEventListener('resize',fit);
+
+// scalloped seal outline (cert 3)
+(function(){
+  const cx=1385,cy=300,n=16,r0=140,r1=160;let d='';
+  for(let i=0;i<=360;i+=2){const a=i*Math.PI/180,r=(r0+r1)/2+(r1-r0)/2*Math.cos(a*n);
+    d+=(i?'L':'M')+(cx+r*Math.cos(a)).toFixed(1)+' '+(cy+r*Math.sin(a)).toFixed(1);}
+  document.getElementById('scal').setAttribute('d',d+'Z');
+})();
+
+// deterministic pseudo-QR (cert 2) – decorative only
+(function(){
+  const g=document.getElementById('qr'),N=25,s=1.9;let seed=7,h='';
+  const rnd=()=>(seed=(seed*1103515245+12345)&0x7fffffff)/0x7fffffff;
+  const finder=(x,y)=>x<7&&y<7||x>N-8&&y<7||x<7&&y>N-8;
+  for(let y=0;y<N;y++)for(let x=0;x<N;x++){
+    let on;
+    if(finder(x,y)){const lx=x%(N-7)<7?x%(N-7):x-(N-7),ly=y%(N-7)<7?y%(N-7):y-(N-7);
+      on=lx==0||lx==6||ly==0||ly==6||(lx>1&&lx<5&&ly>1&&ly<5);}
+    else on=rnd()>.5;
+    if(on)h+=`<rect x="${x*s}" y="${y*s}" width="${s}" height="${s}" fill="#111"/>`;
+  }
+  g.innerHTML=h;
+})();
+fit();
+</script>
+</body>
+</html>
